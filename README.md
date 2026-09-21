@@ -4,7 +4,7 @@
 
 <ul>
   <li>Apenas buscando conhecimento.</li>
-  <li>Tenho 24 anos.</li>
+  <li>Tenho 25 anos.</li>
   <li>Técnico em Redes de Computadores.</li>
   <li>Bacharel em Sistemas de Informação.</li>
   <li>Mestrando em Engenharia da Computação na Universidade de Pernambuco</li>
