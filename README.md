@@ -4,7 +4,7 @@
 
 <ul>
   <li>Backend developer</li>
-  <li>I like to play with low level programming, systems engineering and IA development</li>
+  <li>I like to play with low level programming, systems engineering and AI development</li>
   <li>25 years</li>
   <li>I am doing a master's in Computer Engineering, researching preprocessing effects to SPM in VLE logs</li>
 </ul> 
